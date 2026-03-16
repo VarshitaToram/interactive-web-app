@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Interactive Web Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('quiz')">Quiz</button>
+<button onclick="showPage('carousel')">Carousel</button>
+<button onclick="showPage('joke')">Jokes</button>
+</nav>
+
+
+<!-- HOME -->
+
+<section id="home">
+
+<h1>Interactive Web Application</h1>
+<p>Welcome! Explore Quiz, Image Carousel and Random Jokes.</p>
+
+</section>
+
+
+<!-- QUIZ -->
+
+<section id="quiz">
+
+<h1>Web Development Quiz</h1>
+
+<p id="question"></p>
+
+<button class="quiz-option" onclick="checkAnswer(this.innerText)"></button>
+<button class="quiz-option" onclick="checkAnswer(this.innerText)"></button>
+<button class="quiz-option" onclick="checkAnswer(this.innerText)"></button>
+
+<p id="result"></p>
+
+</section>
+
+
+<!-- CAROUSEL -->
+
+<section id="carousel">
+
+<h1>Image Carousel</h1>
+
+<img id="slider" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+
+<br><br>
+
+<button onclick="prevImage()">Previous</button>
+<button onclick="nextImage()">Next</button>
+
+</section>
+
+
+<!-- JOKE -->
+
+<section id="joke">
+
+<h1>Random Joke Generator</h1>
+
+<button onclick="getJoke()">Get Joke</button>
+
+<p id="jokeText">Click the button to get a joke.</p>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

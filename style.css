@@ -1,0 +1,89 @@
+body{
+font-family: Arial;
+margin:0;
+text-align:center;
+color:white;
+}
+
+/* NAVIGATION */
+
+nav{
+background:#333;
+padding:15px;
+}
+
+nav button{
+background:#28a745;
+color:white;
+border:none;
+padding:10px 15px;
+margin:5px;
+cursor:pointer;
+border-radius:5px;
+}
+
+nav button:hover{
+background:#1e7e34;
+}
+
+/* SECTIONS */
+
+section{
+display:none;
+padding:60px;
+min-height:100vh;
+background-size:cover;
+background-position:center;
+}
+
+/* HOME BACKGROUND */
+
+#home{
+display:block;
+background-image:url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+}
+
+/* QUIZ BACKGROUND */
+
+#quiz{
+background-image:url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b");
+}
+
+/* CAROUSEL BACKGROUND */
+
+#carousel{
+background-image:url("https://images.unsplash.com/photo-1500534314209-a25ddb2bd429");
+}
+
+/* CALM JOKE BACKGROUND */
+
+#joke{
+background-image:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+}
+
+/* IMAGE STYLE */
+
+img{
+width:350px;
+border-radius:10px;
+margin-top:20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:768px){
+
+img{
+width:250px;
+}
+
+nav button{
+width:80%;
+margin-top:10px;
+}
+
+section{
+padding:40px;
+}
+
+}
